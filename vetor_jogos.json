@@ -1,0 +1,16 @@
+[
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-12 20:36:59",
+    "file": "vetor_jogos.js",
+    "line": 7,
+    "column": 1
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-12 20:38:32",
+    "file": "vetor_jogos.js",
+    "line": 11,
+    "column": 1
+  }
+]

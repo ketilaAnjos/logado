@@ -1,0 +1,16 @@
+[
+  {
+    "keyword": "alert",
+    "timestamp": "2026-02-24 22:15:22",
+    "file": "Exercicio_03.js",
+    "line": 3,
+    "column": 5
+  },
+  {
+    "keyword": "else",
+    "timestamp": "2026-02-24 22:15:40",
+    "file": "Exercicio_03.js",
+    "line": 4,
+    "column": 5
+  }
+]
